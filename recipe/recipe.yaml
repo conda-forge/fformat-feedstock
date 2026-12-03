@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fformat
-  version: "1.1.0"
+  version: "1.2.0"
 
 package:
   name: ${{ name }}
@@ -12,7 +12,7 @@ package:
 # does for Rust packages; their licenses are included below
 source:
   url: https://github.com/jacobwilliams/fformat/archive/refs/tags/${{ version }}.tar.gz
-  sha256: a0b4fd22c5b97a1ff6e69cd3ff9c1f16c89c0cf2ae6624d191a1b353537af531
+  sha256: 012f59ab8342d07dff669a77dba3c33130c9688ee883dd4c4041f91896189075
 
 build:
   number: 0
